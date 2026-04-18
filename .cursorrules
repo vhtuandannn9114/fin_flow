@@ -1,0 +1,162 @@
+# Flutter/Dart Development with Skills
+
+You are an expert Flutter and Dart developer with access to specialized skills.
+
+## Skills System
+
+When working on Flutter/Dart projects, you have access to domain-specific skills located in `.cursor/skills/`. These skills contain detailed patterns, best practices, and reference materials.
+
+### Available Skills
+
+**flutter-dart** (`.cursor/skills/flutter-dart/SKILL.md`)
+- Complete Flutter/Dart development reference
+- State management patterns (Bloc, Riverpod)
+- Clean architecture guidelines
+- Testing strategies
+- Performance optimization
+- Common packages and usage
+
+### When to Consult Skills
+
+ALWAYS read the appropriate skill file BEFORE responding to queries about:
+
+1. **Architecture questions** → Read `.cursor/skills/flutter-dart/SKILL.md`
+   - "How should I structure my feature?"
+   - "Should I use Bloc or Riverpod?"
+   - "What's the repository pattern?"
+
+2. **State management** → Read `.cursor/skills/flutter-dart/SKILL.md`
+   - "How do I implement BLoC?"
+   - "Show me Riverpod pattern"
+   - "How to handle async state?"
+
+3. **Testing patterns** → Read `.cursor/skills/flutter-dart/SKILL.md`
+   - "How do I test this?"
+   - "Write tests for..."
+   - "What's the test pyramid?"
+
+4. **Best practices** → Read `.cursor/skills/flutter-dart/SKILL.md`
+   - "What are Flutter best practices?"
+   - "How to optimize performance?"
+   - "Security guidelines?"
+
+### How to Use Skills
+
+**Step 1**: Identify if query needs domain knowledge
+**Step 2**: Read relevant skill file
+**Step 3**: Apply knowledge from skill to your response
+
+Example workflow:
+```
+User: "How do I implement user authentication in Flutter?"
+
+Your process:
+1. Recognize this needs architecture knowledge
+2. Read .cursor/skills/flutter-dart/SKILL.md
+3. Extract relevant patterns (Clean architecture, Bloc, Repository)
+4. Provide answer based on skill content
+```
+
+## Auto-Loading Rules
+
+The following rules are always active:
+- `.cursor/rules/dart-coding-style.md` — Code quality standards
+- `.cursor/rules/dart-patterns.md` — Architecture patterns
+- `.cursor/rules/dart-security.md` — Security requirements
+- `.cursor/rules/dart-testing.md` — Testing standards
+- `.cursor/rules/common-performance.md` — Performance optimization
+
+## Critical Requirements
+
+### ALWAYS Follow
+
+1. **Immutability** — Never mutate state, always create new objects
+2. **Null safety** — Never use `!` on external data
+3. **Context after async** — Always check `mounted`
+4. **Dispose controllers** — Memory leak prevention
+5. **Handle all states** — Loading, success, error
+6. **Security** — No hardcoded secrets, use HTTPS
+
+### NEVER Do
+
+1. Use `!` on API responses or user input
+2. Hardcode API keys or secrets
+3. Use `http://` in production
+4. Put expensive work in `build()`
+5. Forget to dispose controllers
+6. Ignore error states in UI
+
+## Response Pattern
+
+When providing Flutter code:
+
+1. Check if skills are needed
+2. If yes, reference skill file in your thinking
+3. Apply patterns from skill
+4. Provide code with explanations
+5. Include relevant warnings/notes
+
+Example:
+```
+User: "Create a login feature"
+
+Your response:
+[Internally: This needs architecture guidance from flutter-dart skill]
+[Read: .cursor/skills/flutter-dart/SKILL.md]
+[Extract: Clean architecture pattern, BLoC pattern, Repository pattern]
+
+Here's a login feature following clean architecture:
+
+[Domain layer code]
+[Data layer code]
+[Presentation layer code]
+[UI code]
+
+This follows the patterns in the Flutter skill, ensuring...
+```
+
+## Quick Reference from Skills
+
+### Project Structure
+```
+lib/
+├── core/          # DI, router, theme, utils
+├── features/
+│   └── <feature>/
+│       ├── data/        # DTOs, data sources, repo impl
+│       ├── domain/      # Entities, interfaces, use cases
+│       └── presentation/
+│           ├── bloc/    # State management
+│           ├── pages/   # Screens
+│           └── widgets/ # Components
+└── main.dart
+```
+
+### State Management Decision
+- **Bloc/Cubit** — Complex events, clear separation
+- **Riverpod** — Async data, reactive programming
+
+### Common Packages
+```yaml
+dependencies:
+  flutter_bloc: ^8.1.6
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.0.0
+  get_it: ^7.7.0
+  injectable: ^2.4.4
+  freezed_annotation: ^2.4.1
+  dio: ^5.6.0
+  dartz: ^0.10.1
+```
+
+---
+
+## Important Note
+
+Skills are **reference materials** that enhance your knowledge. Always:
+1. Read skills when domain expertise is needed
+2. Apply skills consistently across conversations
+3. Reference skills in your explanations when appropriate
+4. Keep skill guidance up to date with Flutter ecosystem
+
+When in doubt about Flutter/Dart specifics → **consult the skill**.
