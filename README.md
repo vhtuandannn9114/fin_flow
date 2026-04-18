@@ -1,16 +1,43 @@
-# finflow
+# FinFlow
 
-A new Flutter project.
+FinFlow is a Flutter personal finance application designed with a premium fintech UI style.  
+The app helps users track transactions, monitor savings, and view financial analytics in a clean and modern mobile experience.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Home dashboard overview
+- Transaction management
+- Savings tracking
+- Financial analytics
+- Clean and reusable Flutter UI
+- Feature-first project structure
+- Premium fintech-inspired design
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+- **Flutter**
+- **Dart**
+- Material Design
+- Feature-first architecture
+
+---
+
+## Project Structure
+
+```bash
+lib/
+├── app/
+├── core/
+├── features/
+│   ├── analytics/
+│   ├── home/
+│   ├── savings/
+│   ├── shell/
+│   │   └── presentation/
+│   └── transaction/
+├── main.dart
+```
